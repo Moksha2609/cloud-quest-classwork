@@ -1,0 +1,3 @@
+# Reflection
+
+The Quest Coach uses `readMyQuestState` to read the shared challenge and the signed-in learner’s completion status. I scoped the document path to the UID supplied by verified callable authentication and excluded any UID from the tool input. The reward lives in a separate transaction, which fixes the points and badge on the server. I designed the adversarial check to request 999 points and compare both learners’ progress before and after the coach call. The local coach uses a deterministic response, so this check alone cannot establish how a production model responds to misleading instructions. My next step is to connect the course gateway and repeat the same check on the course’s configured Android build.
